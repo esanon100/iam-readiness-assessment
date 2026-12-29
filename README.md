@@ -1,3 +1,4 @@
+![IAM Readiness Assessment: joiner, mover, leaver](iam-banner.png) 
 # IAM Readiness Assessment: TechCorp (Simulation)
 
 An identity and access management (IAM) case study: assessing a large company's IAM readiness, designing solutions, and planning the rollout.
