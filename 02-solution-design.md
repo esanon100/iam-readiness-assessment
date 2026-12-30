@@ -4,6 +4,8 @@
 
 **Goal:** design IAM solutions for TechCorp's two focus areas: user lifecycle management and access control. Both are built on Microsoft Entra ID.
 
+**Full document:** [IAM Solution Design (PDF)](TechCorp_IAM_Solution_Design.pdf)
+
 ## Solution 1: Automated user lifecycle
 
 **Problem:** onboarding and offboarding are hard to manage, and manual work leads to errors.
