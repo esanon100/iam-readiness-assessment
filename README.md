@@ -1,4 +1,4 @@
-![IAM Readiness Assessment: joiner, mover, leaver](iam-banner.png)
+[![IAM Readiness Assessment: joiner, mover, leaver](iam-banner.gif)](02-solution-design.md)
 
 # IAM Readiness Assessment: TechCorp (Simulation)
 
